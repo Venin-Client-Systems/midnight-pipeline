@@ -1,5 +1,7 @@
 # Midnight
 
+**Maintenance paused.** The install and usage guide covers the published version. Review the [security notes](SECURITY.md) before use.
+
 **Your Mac writes code while you sleep.**
 
 Midnight is an autonomous overnight coding pipeline that runs on a local model. Give it a backlog. Each night it picks a task, writes the change, proves it against your tests in a sandbox, has a second pass review it, and commits what passes. You wake up to finished work and a full record of how it got there, with no cloud bill for routine coding.

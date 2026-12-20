@@ -1,10 +1,10 @@
 # Midnight development
 
-Follow the parent workspace instructions and VENIN account boundaries. Track Midnight work in GitHub and the Site / Project Map, never the personal operating picture. Midnight owns the overnight schedule and membership register. Product implementations remain in their own repositories.
+Development is paused. A documentation task does not authorise starting services, admitting projects or changing schedules. Follow the repository owner's instructions. Keep local runtime records private.
 
-The owner defines broad goals through Codex; Codex maintains `projects.json`, project briefs and backlogs; Midnight dispatches local implementation and independent review. Do not count attempts, generated patches or pending reviews as accepted achievements. Preserve session history and evidence.
+When enabled by an operator, Midnight uses the local `projects.json` for project membership. Product changes belong in their own repositories. Do not count attempts, generated patches or pending reviews as accepted achievements. Preserve session history and evidence.
 
-Run `python3 -m unittest discover -s tests -v` for controller changes. Tests must use temporary state and fake backends, never invoke live models or mutate the installed schedule. Inspect live status read-only after installation changes. Keep the single installed LaunchAgent, project membership, shared MAP and VENIN authority record consistent.
+Run `python3 -m unittest discover -s tests -v` for controller changes. Tests must use temporary state and fake backends, never invoke live models or mutate the installed schedule. Inspect live status read-only after installation changes. Keep the installed services, project membership and operator-approved schedule consistent.
 
 Apply [OPEN_SOURCE.md](OPEN_SOURCE.md) across every admitted project. Treat reuse as a standing planning, implementation and review preference. Preserve policy propagation through every dispatch and future backend admission, and retain upstream provenance and required notices.
 

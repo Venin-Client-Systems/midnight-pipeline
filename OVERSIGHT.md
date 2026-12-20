@@ -153,8 +153,7 @@ Allowed actions are set_primary_provider, overrule_decision, unretire_task,
 pause and resume. Pause/resume shares the CLI implementation. Every change is
 appended to `runtime/owner-actions.jsonl` and emitted into the workflow event
 history. If a control reports an uncertain failure, inspect the action log and
-current state before retrying. The operating picture is a reporting record;
-it grants no account or execution authority.
+current state before retrying. Reports grant no account or execution authority.
 
 ## Guardian and rollout
 
