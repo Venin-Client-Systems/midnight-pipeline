@@ -140,7 +140,7 @@ The Mac must be powered on, awake and logged in at the scheduled start. Midnight
 
 ## Session ledger
 
-All Midnight runtime state lives under `~/Developer/real-projects/midnight/runtime/`, excluded from Git. The private CSV is runtime/sessions.csv. Open it in Numbers, Excel, a text editor, or ask Codex to read it. It contains one row per scheduled project per session: local date, start/end timestamps, scheduled/override mode, project, why, achieved changes, accepted/attempt counts, outcome, a short paragraph and evidence path. A session normally spans a scheduled window or override; pauses, shutdowns and controller errors also close a session. A restart resumes its checkpoint; duplicate finalisation cannot duplicate ledger rows. All-paused or allowance-limited projects remain waiting until the window ends, allowing a later resume within the same session. A session with no attempts records zero work explicitly.
+The controller stores runtime state under `runtime/` in its checkout, outside Git. The private CSV is runtime/sessions.csv. Open it in Numbers, Excel, a text editor, or ask Codex to read it. It contains one row per scheduled project per session: local date, start/end timestamps, scheduled/override mode, project, why, achieved changes, accepted/attempt counts, outcome, a short paragraph and evidence path. A session normally spans a scheduled window or override; pauses, shutdowns and controller errors also close a session. A restart resumes its checkpoint; duplicate finalisation cannot duplicate ledger rows. All-paused or allowance-limited projects remain waiting until the window ends, allowing a later resume within the same session. A session with no attempts records zero work explicitly.
 
 Summaries derive from accepted commit receipts and saved attempt counters. A failed attempt or pending review is not accepted work. Long overrides create a daily checkpoint at the first task boundary after the Adelaide date changes. A labelled historical commissioning row records the already-verified first local-model task; synthetic test sessions are kept outside the live ledger. `session.json` and `status.json` show work still in progress, before its final CSV row is written. `sessions/<session-id>/` retains backend logs, and the project's own run directories retain patches, checks and reviews.
 
@@ -318,8 +318,6 @@ intents and the commissioning-bound adoption intent survive interruption.
 The independent guardian verifies adoption and restores prior code on failed
 health; failed native sensor verification requests rollback after six minutes.
 State, proof copies and completion receipts stay under
-`runtime/deferred-releases/`, outside Git. Personal operating-picture publication
-is retired: configured legacy completion requests receive an idempotent local
-`venin-completion-record.json` receipt. Historical personal outbox/results remain
-unchanged. VENIN progress is tracked in GitHub and the Site / Project Map.
+`runtime/deferred-releases/`, outside Git. Legacy completion requests receive an idempotent local
+`venin-completion-record.json` receipt. Historical records remain unchanged.
 A queue entry by itself does not schedule or wake an agent.
